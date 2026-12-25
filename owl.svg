@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 132 704 784" role="img" aria-label="雪鴞頭像，橘色眼睛">
+<path d="M512 168C332 168 236 306 236 470C236 560 250 610 262 668C292 800 392 880 512 880C632 880 732 800 762 668C774 610 788 560 788 470C788 306 692 168 512 168Z" fill="#e8ece6"/>
+<path d="M512 330C468 268 384 262 332 310C274 366 274 478 342 532C398 576 476 560 512 500C548 560 626 576 682 532C750 478 750 366 692 310C640 262 556 268 512 330Z" fill="#ffffff"/>
+<circle cx="400" cy="420" r="72" fill="#f07d2e"/>
+<circle cx="624" cy="420" r="72" fill="#f07d2e"/>
+<circle cx="400" cy="420" r="34" fill="#0c1813"/>
+<circle cx="624" cy="420" r="34" fill="#0c1813"/>
+<circle cx="414" cy="405" r="11" fill="#ffffff"/>
+<circle cx="638" cy="405" r="11" fill="#ffffff"/>
+<path d="M312 352L474 376" stroke="#0c1813" stroke-width="30" stroke-linecap="round"/>
+<path d="M712 352L550 376" stroke="#0c1813" stroke-width="30" stroke-linecap="round"/>
+<path d="M512 470L546 506L512 578L478 506Z" fill="#f07d2e"/>
+<g fill="none" stroke="#0c1813" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+<path d="M394 640l26 22l26-22M486 640l26 22l26-22M578 640l26 22l26-22"/>
+<path d="M440 708l26 22l26-22M532 708l26 22l26-22"/>
+<path d="M486 776l26 22l26-22"/>
+</g>
+</svg>
