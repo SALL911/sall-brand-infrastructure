@@ -1,10 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="132 132 760 760" role="img" aria-label="雪鴞標誌，橘色眼睛">
 <path d="M512 176C668 176 786 250 818 330Q842 400 842 492C842 704 704 830 512 884C320 830 182 704 182 492Q182 400 206 330C238 250 356 176 512 176Z" fill="#f2efe8"/>
 <path d="M512 884C320 830 182 704 182 492Q182 448 188 414C214 590 330 700 512 746C694 700 810 590 836 414Q842 448 842 492C842 704 704 830 512 884Z" fill="#cfcac0"/>
-<clipPath id="e"><path d="M150 274L512 410L874 274V900H150Z"/></clipPath>
-<g clip-path="url(#e)"><circle cx="378" cy="470" r="112" fill="#0b0b0b"/><circle cx="378" cy="470" r="88" fill="#f07d2e"/><circle cx="378" cy="470" r="50" fill="#0b0b0b"/><circle cx="398" cy="466" r="14" fill="#f2efe8"/><circle cx="646" cy="470" r="112" fill="#0b0b0b"/><circle cx="646" cy="470" r="88" fill="#f07d2e"/><circle cx="646" cy="470" r="50" fill="#0b0b0b"/><circle cx="666" cy="466" r="14" fill="#f2efe8"/></g>
-<clipPath id="h"><path d="M512 176C668 176 786 250 818 330Q842 400 842 492C842 704 704 830 512 884C320 830 182 704 182 492Q182 400 206 330C238 250 356 176 512 176Z"/></clipPath>
-<path clip-path="url(#h)" d="M150 274L512 410L874 274V346L512 500L150 346Z" fill="#0b0b0b"/>
+<circle cx="378" cy="478" r="112" fill="#0b0b0b"/><circle cx="378" cy="478" r="88" fill="#f07d2e"/><circle cx="378" cy="478" r="50" fill="#0b0b0b"/><circle cx="398" cy="474" r="14" fill="#f2efe8"/><circle cx="646" cy="478" r="112" fill="#0b0b0b"/><circle cx="646" cy="478" r="88" fill="#f07d2e"/><circle cx="646" cy="478" r="50" fill="#0b0b0b"/><circle cx="666" cy="474" r="14" fill="#f2efe8"/>
+<clipPath id="l"><path d="M150 396Q378 372 512 420Q646 372 874 396V150H150Z"/></clipPath>
+<g clip-path="url(#l)" fill="#f2efe8"><circle cx="378" cy="478" r="114"/><circle cx="646" cy="478" r="114"/></g>
+<g fill="none" stroke="#0b0b0b" stroke-width="30" stroke-linecap="round">
+<path d="M268 396Q378 366 484 404"/><path d="M540 404Q646 366 756 396"/>
+</g>
 <path d="M452 540H572L512 660Z" fill="#f07d2e"/>
 <g fill="none" stroke="#0b0b0b" stroke-width="22" stroke-linejoin="miter">
 <path d="M458 720L512 752L566 720"/><path d="M476 780L512 802L548 780"/>
