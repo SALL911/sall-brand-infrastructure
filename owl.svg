@@ -1,18 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 132 704 784" role="img" aria-label="雪鴞頭像，橘色眼睛">
-<path d="M512 168C332 168 236 306 236 470C236 560 250 610 262 668C292 800 392 880 512 880C632 880 732 800 762 668C774 610 788 560 788 470C788 306 692 168 512 168Z" fill="#e8ece6"/>
-<path d="M512 330C468 268 384 262 332 310C274 366 274 478 342 532C398 576 476 560 512 500C548 560 626 576 682 532C750 478 750 366 692 310C640 262 556 268 512 330Z" fill="#ffffff"/>
-<circle cx="400" cy="420" r="72" fill="#f07d2e"/>
-<circle cx="624" cy="420" r="72" fill="#f07d2e"/>
-<circle cx="400" cy="420" r="34" fill="#0c1813"/>
-<circle cx="624" cy="420" r="34" fill="#0c1813"/>
-<circle cx="414" cy="405" r="11" fill="#ffffff"/>
-<circle cx="638" cy="405" r="11" fill="#ffffff"/>
-<path d="M312 352L474 376" stroke="#0c1813" stroke-width="30" stroke-linecap="round"/>
-<path d="M712 352L550 376" stroke="#0c1813" stroke-width="30" stroke-linecap="round"/>
-<path d="M512 470L546 506L512 578L478 506Z" fill="#f07d2e"/>
-<g fill="none" stroke="#0c1813" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
-<path d="M394 640l26 22l26-22M486 640l26 22l26-22M578 640l26 22l26-22"/>
-<path d="M440 708l26 22l26-22M532 708l26 22l26-22"/>
-<path d="M486 776l26 22l26-22"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="132 132 760 760" role="img" aria-label="雪鴞標誌，橘色眼睛">
+<path d="M512 176C668 176 786 250 818 330Q842 400 842 492C842 704 704 830 512 884C320 830 182 704 182 492Q182 400 206 330C238 250 356 176 512 176Z" fill="#f2efe8"/>
+<path d="M512 884C320 830 182 704 182 492Q182 448 188 414C214 590 330 700 512 746C694 700 810 590 836 414Q842 448 842 492C842 704 704 830 512 884Z" fill="#cfcac0"/>
+<clipPath id="e"><path d="M150 274L512 410L874 274V900H150Z"/></clipPath>
+<g clip-path="url(#e)"><circle cx="378" cy="470" r="112" fill="#0b0b0b"/><circle cx="378" cy="470" r="88" fill="#f07d2e"/><circle cx="378" cy="470" r="50" fill="#0b0b0b"/><circle cx="398" cy="466" r="14" fill="#f2efe8"/><circle cx="646" cy="470" r="112" fill="#0b0b0b"/><circle cx="646" cy="470" r="88" fill="#f07d2e"/><circle cx="646" cy="470" r="50" fill="#0b0b0b"/><circle cx="666" cy="466" r="14" fill="#f2efe8"/></g>
+<clipPath id="h"><path d="M512 176C668 176 786 250 818 330Q842 400 842 492C842 704 704 830 512 884C320 830 182 704 182 492Q182 400 206 330C238 250 356 176 512 176Z"/></clipPath>
+<path clip-path="url(#h)" d="M150 274L512 410L874 274V346L512 500L150 346Z" fill="#0b0b0b"/>
+<path d="M452 540H572L512 660Z" fill="#f07d2e"/>
+<g fill="none" stroke="#0b0b0b" stroke-width="22" stroke-linejoin="miter">
+<path d="M458 720L512 752L566 720"/><path d="M476 780L512 802L548 780"/>
 </g>
 </svg>
